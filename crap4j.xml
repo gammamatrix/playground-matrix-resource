@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <crap_result>
   <project/>
-  <timestamp>2026-11-22 18:06:46</timestamp>
+  <timestamp>2026-12-26 18:33:34</timestamp>
   <stats>
     <name>Method Crap Stats</name>
-    <methodCount>271</methodCount>
+    <methodCount>274</methodCount>
     <crapMethodCount>1</crapMethodCount>
     <crapLoad>9</crapLoad>
-    <totalCrap>1164.36</totalCrap>
-    <crapMethodPercent>0.37</crapMethodPercent>
+    <totalCrap>1167.36</totalCrap>
+    <crapMethodPercent>0.36</crapMethodPercent>
   </stats>
   <methods>
     <method>
@@ -2510,6 +2510,17 @@
     </method>
     <method>
       <package>Playground\Matrix\Resource\Http\Requests\Ticket</package>
+      <className>Playground\Matrix\Resource\Http\Requests\Ticket\CreateRequest</className>
+      <methodName>rules</methodName>
+      <methodSignature>rules(): array</methodSignature>
+      <fullMethod>rules(): array</fullMethod>
+      <crap>1</crap>
+      <complexity>1</complexity>
+      <coverage>100</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Matrix\Resource\Http\Requests\Ticket</package>
       <className>Playground\Matrix\Resource\Http\Requests\Ticket\DestroyRequest</className>
       <methodName>rules</methodName>
       <methodSignature>rules(): array</methodSignature>
@@ -2522,11 +2533,33 @@
     <method>
       <package>Playground\Matrix\Resource\Http\Requests\Ticket</package>
       <className>Playground\Matrix\Resource\Http\Requests\Ticket\StoreRequest</className>
+      <methodName>rules</methodName>
+      <methodSignature>rules(): array</methodSignature>
+      <fullMethod>rules(): array</fullMethod>
+      <crap>1</crap>
+      <complexity>1</complexity>
+      <coverage>100</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Matrix\Resource\Http\Requests\Ticket</package>
+      <className>Playground\Matrix\Resource\Http\Requests\Ticket\StoreRequest</className>
       <methodName>prepareForValidation</methodName>
       <methodSignature>prepareForValidation()</methodSignature>
       <fullMethod>prepareForValidation()</fullMethod>
       <crap>2</crap>
       <complexity>2</complexity>
+      <coverage>100</coverage>
+      <crapLoad>0</crapLoad>
+    </method>
+    <method>
+      <package>Playground\Matrix\Resource\Http\Requests\Ticket</package>
+      <className>Playground\Matrix\Resource\Http\Requests\Ticket\UpdateRequest</className>
+      <methodName>rules</methodName>
+      <methodSignature>rules(): array</methodSignature>
+      <fullMethod>rules(): array</fullMethod>
+      <crap>1</crap>
+      <complexity>1</complexity>
       <coverage>100</coverage>
       <crapLoad>0</crapLoad>
     </method>
