@@ -40,6 +40,13 @@
         :rules="['maxlength' => 255]"
     />
 
+    <x-playground::forms.column-select
+        column="project_id"
+        key="title"
+        label="Project"
+        :records="\Playground\Matrix\Models\Project::all()->toArray()"
+    />
+
     @php
         if ("patch" === $_method) {
             $parents = Playground\Matrix\Models\Milestone::where("id", "!=", $data->id)->get();

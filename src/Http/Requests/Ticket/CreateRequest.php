@@ -103,16 +103,16 @@ class CreateRequest extends FormRequest
         'label' => ['string'],
         'title' => ['string'],
         'byline' => ['string'],
-        'slug' => ['nullable', 'string'],
+        // 'slug' => ['nullable', 'string'],
         'url' => ['string'],
         'description' => ['string'],
         'introduction' => ['string'],
         'content' => ['nullable', 'string'],
         'summary' => ['nullable', 'string'],
         'handler' => ['nullable', 'string'],
-        'key' => ['nullable', 'string'],
-        'code' => ['nullable', 'integer'],
-        'key_code_hash' => ['nullable', 'string'],
+        //        'key' => ['nullable', 'string'],
+        //        'code' => ['nullable', 'integer'],
+        //        'key_code_hash' => ['nullable', 'string'],
         'priority' => ['nullable', 'string'],
         'severity' => ['nullable', 'string'],
         'resolution' => ['nullable', 'string'],
@@ -141,4 +141,14 @@ class CreateRequest extends FormRequest
         'sources' => ['nullable', 'array'],
         '_return_url' => ['nullable', 'url'],
     ];
+
+    /**
+     * Get the validation rules that apply to the request.
+     *
+     * @return array<string, mixed>
+     */
+    public function rules(): array
+    {
+        return parent::rules();
+    }
 }

@@ -40,6 +40,12 @@
         :rules="['maxlength' => 255]"
     />
 
+    <x-playground::forms.column
+        column="code_name"
+        label="Code Name"
+        :rules="['maxlength' => 255]"
+    />
+
     @php
         if ("patch" === $_method) {
             $parents = Playground\Matrix\Models\Project::where("id", "!=", $data->id)->get();

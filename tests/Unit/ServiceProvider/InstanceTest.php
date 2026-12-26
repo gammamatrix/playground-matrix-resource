@@ -51,8 +51,6 @@ class InstanceTest extends TestCase
 
         /**
          * @var array<class-string, class-string> $policies
-         *
-         * @phpstan-ignore varTag.nativeType
          */
         $policies = [
             '\\Some\\InvalidModelClass' => '\\Some\\InvalidPolicyClass',
@@ -82,8 +80,6 @@ class InstanceTest extends TestCase
 
         /**
          * @var array<class-string, class-string> $policies
-         *
-         * @phpstan-ignore varTag.nativeType
          */
         $policies = [
             Model::class => '\\Some\\InvalidPolicyClass',

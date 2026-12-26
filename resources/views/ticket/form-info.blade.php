@@ -40,6 +40,22 @@
         :rules="['maxlength' => 255]"
     />
 
+    @if ("post" === $_method)
+        <x-playground::forms.column-select
+            column="project_id"
+            key="title"
+            label="Project"
+            :records="\Playground\Matrix\Models\Project::all()->toArray()"
+        />
+    @endif
+
+    <x-playground::forms.column-select
+        column="sprint_id"
+        key="title"
+        label="Sprint"
+        :records="\Playground\Matrix\Models\Sprint::all()->toArray()"
+    />
+
     @php
         if ("patch" === $_method) {
             $parents = Playground\Matrix\Models\Ticket::where("id", "!=", $data->id)->get();

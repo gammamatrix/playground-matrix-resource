@@ -103,16 +103,12 @@ class UpdateRequest extends BaseUpdateRequest
         'label' => ['string'],
         'title' => ['string'],
         'byline' => ['string'],
-        'slug' => ['nullable', 'string'],
         'url' => ['string'],
         'description' => ['string'],
         'introduction' => ['string'],
         'content' => ['nullable', 'string'],
         'summary' => ['nullable', 'string'],
         'handler' => ['nullable', 'string'],
-        'key' => ['nullable', 'string'],
-        'code' => ['nullable', 'integer'],
-        'key_code_hash' => ['nullable', 'string'],
         'priority' => ['nullable', 'string'],
         'severity' => ['nullable', 'string'],
         'resolution' => ['nullable', 'string'],
@@ -142,7 +138,18 @@ class UpdateRequest extends BaseUpdateRequest
         '_return_url' => ['nullable', 'url'],
     ];
 
-    protected string $slug_table = 'matrix_tickets';
+    // slug table should not be settable on ticket.
+    // protected string $slug_table = '';
+
+    /**
+     * Get the validation rules that apply to the request.
+     *
+     * @return array<string, mixed>
+     */
+    public function rules(): array
+    {
+        return static::RULES;
+    }
 
     /**
      * Prepare the data for validation.
@@ -151,8 +158,6 @@ class UpdateRequest extends BaseUpdateRequest
      */
     protected function prepareForValidation()
     {
-        parent::prepareForValidation();
-
         $input = [];
 
         $this->filterContentFields($input);

@@ -517,6 +517,7 @@ class TicketController extends Controller
         $user = $request->user();
 
         $ticket->modified_by_id = $user?->id;
+        $this->handleTicketCode($ticket, $ticket->project_id);
 
         $ticket->update($validated);
 
